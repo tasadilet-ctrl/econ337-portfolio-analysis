@@ -1,0 +1,8 @@
+.DS_Store
+.Rhistory
+.RData
+
+# a teammate's individual paper-trading export -- unused by the scripts,
+# and personally identifies him beyond report-level credit
+Portfolio_Performance_Aldiyar_Ramazanov.xlsx
+Portfolio_Transactions_Aldiyar_Ramazanov.xlsx
